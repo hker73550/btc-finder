@@ -2,9 +2,9 @@ import hashlib
 import ecdsa
 import base58
 
-def generate_address(private_key):
+def generate_address(15YpohzbsrqkFv3XrBP77iF7Zu1rgohnTE):
     # Converting the private key from hexadecimal to bytes
-    private_key_bytes = bytes.fromhex(private_key)
+    private_key_bytes = bytes.fromhex(15YpohzbsrqkFv3XrBP77iF7Zu1rgohnTE)
 
     # Generating the public key from the private key
     signing_key = ecdsa.SigningKey.from_string(private_key_bytes, curve=ecdsa.SECP256k1)
